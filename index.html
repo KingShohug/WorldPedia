@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="bn"><head><style>html{touch-action:manipulation;-webkit-tap-highlight-color:transparent}button,a,[onclick]{touch-action:manipulation}</style>
+<html lang="bn"><head><style id="speed-fix-css">*{-webkit-tap-highlight-color:transparent}button,a{touch-action:manipulation}img{decoding:async}</style><style>html{touch-action:manipulation;-webkit-tap-highlight-color:transparent}button,a,[onclick]{touch-action:manipulation}</style>
 <script>/*__fastClick*/(function(){
 var _si=window.setInterval;
 window.setInterval=function(fn,ms){
@@ -22,7 +22,7 @@ window.MutationObserver=function(cb){
 window.MutationObserver.prototype=_MO.prototype;
 })();</script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-visual"><style>html{background:#04150e}html:not(.ready) body>*:not(#splash){visibility:hidden!important}#splash{pointer-events:none!important}</style>
-<script>setTimeout(function(){document.documentElement.classList.add('ready');},2500);</script>
+<script>setTimeout(function(){document.documentElement.classList.add('ready');},50);</script>
 <title>বিশ্ব জ্ঞানকোষ | WorldPedia</title><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png"><style>#splash{position:fixed;inset:0;z-index:99999;background:#04150e;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;animation:splashHide .25s ease .35s forwards}#splash img{width:min(92vw,420px);height:auto;border-radius:20px;object-fit:contain;animation:none}#splash b{color:#fff;font-size:32px}@keyframes splashZoom{from{transform:scale(.92);opacity:.4}to{transform:scale(1);opacity:1}}@keyframes splashHide{to{opacity:0;visibility:hidden}}</style><style>html{background:#04150e}</style><style>.row{content-visibility:auto;contain-intrinsic-size:auto 260px}img{content-visibility:auto}</style><script>(function(){var si=window.setInterval;window.setInterval=function(fn,ms){var a=[].slice.call(arguments,2);return si(function(){if(!document.hidden)fn.apply(null,a)},Math.max(ms||0,1000))};})();</script>
 <style>
 :root{color-scheme:light;--bg:#f4f7f4;--card:#fff;--ink:#12261c;--mut:#6b7f74;--em:#0b7a53;--line:#e2eae4;--chip:#eaf2ec}
@@ -12263,10 +12263,7 @@ function build(){
  var b1=document.createElement('button');b1.className='more-box';b1.id='awardBox';
  b1.innerHTML='<span class="ic">🏆</span><b>পুরস্কার ও খেলা</b><small>নোবেল · অলিম্পিক · বিশ্বকাপ · রেকর্ড</small>';
  b1.onclick=function(){awardPage.style.display='block';awardPage.scrollTop=0;};
- var b2=document.createElement('button');b2.className='more-box';b2.id='sciBox';
- b2.innerHTML='<span class="ic">🔬</span><b>বিজ্ঞান</b><small>মানবদেহ · পর্যায় সারণি · আবিষ্কার · বিজ্ঞানী</small>';
- b2.onclick=function(){sciPage.style.display='block';sciPage.scrollTop=0;};
- grid.appendChild(b1);grid.appendChild(b2);
+ grid.appendChild(b1);
 }
 setInterval(build,400);
 })();</script><script>/*__hdAwardSci2*/(function(){var D={"prizes": [["অস্কার", "১৯২৯", "যুক্তরাষ্ট্র", "সিনেমার সবচেয়ে বড় পুরস্কার"], ["গ্র্যামি", "১৯৫৯", "যুক্তরাষ্ট্র", "সংগীতের সেরা পুরস্কার"], ["পুলিৎজার", "১৯১৭", "যুক্তরাষ্ট্র", "সাংবাদিকতা ও সাহিত্য"], ["বুকার পুরস্কার", "১৯৬৯", "ইংল্যান্ড", "ইংরেজি উপন্যাসের সেরা"], ["রামন ম্যাগসেসে", "১৯৫৮", "ফিলিপাইন", "এশিয়ার নোবেল বলা হয়, বাংলাদেশের অনেকেই পেয়েছেন"], ["ফিল্ডস মেডেল", "১৯৩৬", "আন্তর্জাতিক", "গণিতের নোবেল, ৪০ বছরের কম বয়সীদের"], ["টুরিং পুরস্কার", "১৯৬৬", "আন্তর্জাতিক", "কম্পিউটার বিজ্ঞানের নোবেল"], ["স্বাধীনতা পুরস্কার", "১৯৭৭", "বাংলাদেশ", "দেশের সর্বোচ্চ বেসামরিক পুরস্কার"], ["একুশে পদক", "১৯৭৬", "বাংলাদেশ", "দ্বিতীয় সর্বোচ্চ বেসামরিক পুরস্কার"], ["বাংলা একাডেমি পুরস্কার", "১৯৬০", "বাংলাদেশ", "সাহিত্যের সেরা পুরস্কার"], ["জাতীয় চলচ্চিত্র পুরস্কার", "১৯৭৫", "বাংলাদেশ", "সিনেমার সেরা পুরস্কার"], ["বেগম রোকেয়া পদক", "১৯৯৬", "বাংলাদেশ", "নারী উন্নয়নে অবদানের জন্য"]], "bd": [["১৯৮৪", "অলিম্পিকে প্রথম অংশগ্রহণ", "লস অ্যাঞ্জেলেস অলিম্পিক"], ["১৯৯৭", "আইসিসি ট্রফি জয়", "কেনিয়াকে হারিয়ে বিশ্বকাপে ওঠে, অধিনায়ক আকরাম খান"], ["১৯৯৯", "বিশ্বকাপে পাকিস্তানকে হারানো", "প্রথম বিশ্বকাপেই বড় জয়"], ["২০০০", "টেস্ট মর্যাদা লাভ", "১০ম টেস্ট খেলুড়ে দেশ"], ["২০০৭", "বিশ্বকাপে ভারতকে হারানো", "সুপার এইটে ওঠে"], ["২০১২", "এশিয়া কাপ ফাইনাল", "পাকিস্তানের কাছে মাত্র ২ রানে হার"], ["২০১৫", "বিশ্বকাপ কোয়ার্টার ফাইনাল", "ইংল্যান্ডকে হারিয়ে"], ["২০১৬", "অনূর্ধ্ব-১৯ এশিয়া কাপ ও নারী এশিয়া কাপ ২০১৮", "নারী দল ভারতকে হারিয়ে চ্যাম্পিয়ন"], ["২০২০", "অনূর্ধ্ব-১৯ বিশ্বকাপ জয়", "ভারতকে হারিয়ে প্রথম বিশ্বকাপ, অধিনায়ক আকবর আলী"], ["২০২৩", "নারী ফুটবলে সাফ জয় ধারাবাহিক", "২০২২ ও ২০২৪ সালে সাফ চ্যাম্পিয়ন"], ["সাকিব আল হাসান", "বিশ্বসেরা অলরাউন্ডার", "তিন ফরম্যাটেই এক নম্বর হয়েছেন"], ["মাশরাফি, তামিম, মুশফিক, মাহমুদউল্লাহ", "পঞ্চপাণ্ডব", "বাংলাদেশ ক্রিকেটের সোনালি প্রজন্ম"]], "sports": [["ক্রিকেট", "২২ গজ পিচ, ১১ জন", "ব্যাট-বল, উইকেট ৩টি"], ["ফুটবল", "৯০ মিনিট, ১১ জন", "মাঠ প্রায় ১০৫×৬৮ মিটার"], ["হকি", "বাংলাদেশের জাতীয় খেলা", "১১ জন, স্টিক দিয়ে বল"], ["কাবাডি", "বাংলাদেশের জাতীয় খেলা হিসেবে পরিচিত", "৭ জন, দম ধরে খেলা"], ["দাবা", "৬৪ ঘর, ১৬টি করে গুটি", "রাজাকে মাত করাই লক্ষ্য"], ["টেনিস", "গ্র্যান্ড স্লাম ৪টি", "উইম্বলডন, ফ্রেঞ্চ, অস্ট্রেলিয়ান, ইউএস ওপেন"], ["ব্যাডমিন্টন", "শাটলকক, ২১ পয়েন্ট", "সবচেয়ে দ্রুত র‍্যাকেট খেলা"], ["টেবিল টেনিস", "১১ পয়েন্টের গেম", "বল সবচেয়ে হালকা"], ["ভলিবল", "৬ জন, নেটের ওপারে বল", "বাংলাদেশে জনপ্রিয়"], ["অ্যাথলেটিকস", "দৌড়, লাফ, নিক্ষেপ", "অলিম্পিকের প্রাণ"]], "players": [["পেলে", "ব্রাজিল", "ফুটবল", "৩ বার বিশ্বকাপ জয়ী একমাত্র খেলোয়াড়"], ["ম্যারাডোনা", "আর্জেন্টিনা", "ফুটবল", "১৯৮৬ বিশ্বকাপ, হ্যান্ড অব গড"], ["মেসি", "আর্জেন্টিনা", "ফুটবল", "২০২২ বিশ্বকাপ, ৮ বার ব্যালন ডি'অর"], ["রোনালদো", "পর্তুগাল", "ফুটবল", "সবচেয়ে বেশি আন্তর্জাতিক গোল"], ["শচীন টেন্ডুলকার", "ভারত", "ক্রিকেট", "১০০টি আন্তর্জাতিক সেঞ্চুরি"], ["ব্রায়ান লারা", "ওয়েস্ট ইন্ডিজ", "ক্রিকেট", "টেস্টে ৪০০ রান অপরাজিত"], ["মুত্তিয়া মুরালিধরন", "শ্রীলঙ্কা", "ক্রিকেট", "৮০০ টেস্ট উইকেট"], ["সেরেনা উইলিয়ামস", "যুক্তরাষ্ট্র", "টেনিস", "২৩টি গ্র্যান্ড স্লাম একক"], ["মুহাম্মদ আলি", "যুক্তরাষ্ট্র", "বক্সিং", "সর্বকালের সেরা বক্সারদের একজন"], ["মাইকেল জর্ডান", "যুক্তরাষ্ট্র", "বাস্কেটবল", "৬ বার এনবিএ চ্যাম্পিয়ন"], ["উসাইন বোল্ট", "জ্যামাইকা", "দৌড়", "১০০ মিটারে ৯.৫৮ সেকেন্ড"], ["ম্যাগনাস কার্লসেন", "নরওয়ে", "দাবা", "দীর্ঘদিন বিশ্ব চ্যাম্পিয়ন"]], "vit": [["ভিটামিন এ", "চোখ ও ত্বক", "গাজর, মিষ্টি কুমড়া, কলিজা", "রাতকানা"], ["ভিটামিন বি কমপ্লেক্স", "শক্তি ও স্নায়ু", "ডিম, দুধ, ডাল, মাংস", "দুর্বলতা, মুখে ঘা"], ["ভিটামিন সি", "রোগ প্রতিরোধ, ক্ষত সারা", "লেবু, আমলকী, পেয়ারা, কমলা", "স্কার্ভি, মাড়ি থেকে রক্ত"], ["ভিটামিন ডি", "হাড় শক্ত", "রোদ, ডিম, মাছ", "রিকেটস, হাড় নরম"], ["ভিটামিন ই", "ত্বক ও কোষ রক্ষা", "বাদাম, তেল, সবুজ শাক", "পেশি দুর্বলতা"], ["ভিটামিন কে", "রক্ত জমাট", "সবুজ শাকসবজি", "রক্তপাত বন্ধ না হওয়া"], ["আয়রন (লোহা)", "রক্তের হিমোগ্লোবিন", "কলিজা, মাংস, কচুশাক", "রক্তশূন্যতা"], ["ক্যালসিয়াম", "হাড় ও দাঁত", "দুধ, ছোট মাছ, তিল", "হাড় ভঙ্গুর"], ["আয়োডিন", "থাইরয়েড গ্রন্থি", "আয়োডিনযুক্ত লবণ, সামুদ্রিক মাছ", "গলগণ্ড"], ["জিংক", "রোগ প্রতিরোধ, বৃদ্ধি", "মাংস, ডিম, বাদাম", "বৃদ্ধি কম, ক্ষত দেরিতে সারা"]], "blood": [["O পজিটিভ", "সবচেয়ে বেশি মানুষের", "সবাইকে দেওয়া যায় এমন O নেগেটিভ সর্বজনীন দাতা"], ["O নেগেটিভ", "কম পাওয়া যায়", "জরুরি অবস্থায় সবাইকে দেওয়া যায়"], ["A পজিটিভ", "A ও AB কে দেওয়া যায়", "A ও O থেকে নেওয়া যায়"], ["B পজিটিভ", "বাংলাদেশে অনেকের", "B ও AB কে দেওয়া যায়"], ["AB পজিটিভ", "সর্বজনীন গ্রহীতা", "সবার রক্ত নিতে পারে"], ["AB নেগেটিভ", "সবচেয়ে বিরলদের একটি", "শুধু নেগেটিভ রক্ত নিতে পারে"], ["রক্তদান", "১৮–৬০ বছর, ওজন ৪৫ কেজির বেশি", "প্রতি ৪ মাসে একবার দেওয়া যায়, শরীরের ক্ষতি হয় না"]], "dis": [["ডেঙ্গু", "এডিস মশা", "জমা পানি ফেলে দিন, মশারি ব্যবহার, জ্বরে প্যারাসিটামল ছাড়া অন্য ব্যথার ওষুধ নয়"], ["ম্যালেরিয়া", "অ্যানোফিলিস মশা", "মশারি, জ্বর কাঁপুনি হলে পরীক্ষা"], ["ডায়রিয়া", "দূষিত পানি-খাবার", "খাবার স্যালাইনই প্রধান চিকিৎসা"], ["টাইফয়েড", "দূষিত পানি-খাবার", "ফোটানো পানি, হাত ধোয়া, টিকা"], ["যক্ষ্মা (টিবি)", "বাতাসে জীবাণু", "দীর্ঘ কাশি হলে পরীক্ষা, ওষুধ ফ্রি, পুরো কোর্স শেষ করতে হয়"], ["ডায়াবেটিস", "ইনসুলিনের সমস্যা", "কম মিষ্টি, হাঁটা, ওজন নিয়ন্ত্রণ, নিয়মিত পরীক্ষা"], ["উচ্চ রক্তচাপ", "নীরব ঘাতক", "কম লবণ, হাঁটা, ওষুধ নিয়মিত, মাপা জরুরি"], ["হৃদরোগ", "ধমনীতে চর্বি জমা", "ধূমপান ছাড়া, তেল কম, ব্যায়াম"], ["ক্যানসার", "কোষের অনিয়ন্ত্রিত বৃদ্ধি", "তামাক ছাড়া, আগেভাগে ধরা পড়লে চিকিৎসা সম্ভব"], ["হেপাটাইটিস", "ভাইরাস, লিভার", "টিকা আছে, নিরাপদ রক্ত ও সুচ ব্যবহার"]], "aid": [["পুড়ে গেলে", "ঠান্ডা পানি ২০ মিনিট ঢালুন", "বরফ, টুথপেস্ট, তেল লাগাবেন না"], ["কেটে রক্ত পড়লে", "পরিষ্কার কাপড়ে চেপে ধরুন", "রক্ত না থামলে হাসপাতাল"], ["সাপে কাটলে", "কাটা জায়গা নাড়াবেন না, দ্রুত হাসপাতাল", "কাটা, চোষা, শক্ত বাঁধন নয়"], ["বিষ খেলে", "দ্রুত হাসপাতাল, কি খেয়েছে সঙ্গে নিন", "জোর করে বমি করাবেন না"], ["ডুবে গেলে / শ্বাস বন্ধ", "মুখে মুখে শ্বাস ও বুকে চাপ (CPR)", "প্রতি মিনিটে ১০০–১২০ বার চাপ"], ["হিট স্ট্রোক", "ছায়ায় নিন, গায়ে পানি ছিটান", "অজ্ঞান হলে হাসপাতাল"], ["হাড় ভাঙলে", "নাড়াবেন না, শক্ত কিছু দিয়ে বেঁধে হাসপাতাল", "টানাটানি নয়"], ["চোখে কিছু পড়লে", "পরিষ্কার পানিতে ধুয়ে ফেলুন", "ঘষবেন না"], ["বিদ্যুৎ শক", "আগে সুইচ বন্ধ করুন", "খালি হাতে ধরবেন না, শুকনো কাঠ ব্যবহার"]], "si": [["দৈর্ঘ্য", "মিটার", "m"], ["ভর", "কিলোগ্রাম", "kg"], ["সময়", "সেকেন্ড", "s"], ["তাপমাত্রা", "কেলভিন", "K"], ["বিদ্যুৎ প্রবাহ", "অ্যাম্পিয়ার", "A"], ["আলোর তীব্রতা", "ক্যান্ডেলা", "cd"], ["পদার্থের পরিমাণ", "মোল", "mol"], ["বল", "নিউটন", "N"], ["শক্তি / কাজ", "জুল", "J"], ["ক্ষমতা", "ওয়াট", "W"], ["চাপ", "প্যাসকেল", "Pa"], ["কম্পাঙ্ক", "হার্টজ", "Hz"]], "ph": [["লেবুর রস", "২", "শক্ত অ্যাসিড"], ["ভিনেগার", "৩", "অ্যাসিড"], ["কফি", "৫", "হালকা অ্যাসিড"], ["দুধ", "৬.৫", "প্রায় নিরপেক্ষ"], ["বিশুদ্ধ পানি", "৭", "নিরপেক্ষ"], ["রক্ত", "৭.৪", "হালকা ক্ষার"], ["বেকিং সোডা", "৯", "ক্ষার"], ["সাবান পানি", "১০", "ক্ষার"], ["চুনের পানি", "১২", "শক্ত ক্ষার"]], "math": [["ত্রিভুজের ক্ষেত্রফল", "½ × ভূমি × উচ্চতা"], ["বর্গের ক্ষেত্রফল", "বাহু × বাহু"], ["আয়তক্ষেত্রের ক্ষেত্রফল", "দৈর্ঘ্য × প্রস্থ"], ["বৃত্তের ক্ষেত্রফল", "πr², π ≈ ৩.১৪১৬"], ["বৃত্তের পরিধি", "২πr"], ["পিথাগোরাস", "অতিভুজ² = লম্ব² + ভূমি²"], ["সরল সুদ", "আসল × হার × সময় ÷ ১০০"], ["শতকরা", "অংশ ÷ মোট × ১০০"], ["গড়", "সব সংখ্যার যোগ ÷ কয়টি সংখ্যা"], ["বেগ", "দূরত্ব ÷ সময়"], ["১ ডজন", "১২টি, ১ হালি ৪টি, ১ গ্রোস ১৪৪টি"], ["১ রিম কাগজ", "৫০০ শিট"]], "earth": [["পৃথিবীর স্তর", "ভূত্বক, ম্যান্টল, বাইরের কোর, ভিতরের কোর", "কেন্দ্রের তাপ প্রায় ৫,৫০০°C, সূর্যের পৃষ্ঠের মতো"], ["বায়ুমণ্ডল", "ট্রপোস্ফিয়ার, স্ট্র্যাটোস্ফিয়ার, মেসোস্ফিয়ার, থার্মোস্ফিয়ার, এক্সোস্ফিয়ার", "ওজোন স্তর ক্ষতিকর রশ্মি আটকায়"], ["বাতাসে কি আছে", "নাইট্রোজেন ৭৮%, অক্সিজেন ২১%, অন্যান্য ১%", "কার্বন ডাই-অক্সাইড মাত্র ০.০৪%"], ["পানিচক্র", "বাষ্পীভবন, ঘনীভবন, বৃষ্টি, জমা", "একই পানি ঘুরে ঘুরে আসে"], ["ভূমিকম্প", "টেকটনিক প্লেট নড়লে হয়", "রিখটার স্কেলে মাপা হয়, ৭-এর বেশি বড়"], ["ঘূর্ণিঝড়", "গরম সাগরে তৈরি, বাতাস ঘুরতে থাকে", "বাংলাদেশে মে ও অক্টোবর-নভেম্বরে বেশি"], ["ঋতু কেন হয়", "পৃথিবীর অক্ষ ২৩.৫° হেলে আছে", "সূর্যের দূরত্বের জন্য নয়"], ["জোয়ার-ভাটা", "চাঁদের আকর্ষণে সাগরের পানি ওঠানামা", "দিনে সাধারণত দুইবার"]], "myth": [["বাদুড় অন্ধ", "মিথ্যা, বাদুড় দেখতে পায়, শব্দ দিয়েও পথ চেনে"], ["মানুষ মস্তিষ্কের ১০% ব্যবহার করে", "মিথ্যা, প্রায় পুরোটাই কাজে লাগে"], ["বজ্রপাত এক জায়গায় দুইবার পড়ে না", "মিথ্যা, উঁচু ভবনে বারবার পড়ে"], ["গাজর খেলে রাতে চোখে বেশি দেখা যায়", "আংশিক, ভিটামিন এ দরকার, কিন্তু অতিরিক্ত খেলে বাড়ে না"], ["চুল কাটলে ঘন হয়", "মিথ্যা, গোড়া থেকে বাড়ে"], ["সোনার মাছের স্মৃতি ৩ সেকেন্ড", "মিথ্যা, মাসের পর মাস মনে রাখতে পারে"], ["পানি নীল কারণ আকাশের ছায়া", "আংশিক, পানি নিজেও হালকা নীল আলো শোষণ করে"], ["বাম-ডান মস্তিষ্কের মানুষ আলাদা", "মিথ্যা, দুই পাশ একসঙ্গে কাজ করে"]]};
@@ -13878,6 +13875,38 @@ paint();setTimeout(autoBk,3000);setInterval(autoBk,10*60*1000);
 document.addEventListener('visibilitychange',function(){if(document.hidden)autoBk()});
 })();
 </script>
+
+<script id="refresh-section-fix">
+(function(){
+ var KEY='lastSectionV1',restoring=true;
+ function openIds(){var a=[];document.querySelectorAll('.open[id]').forEach(function(e){if(e.id!=='bottomNav'&&e.id!=='keepEditor')a.push(e.id)});return a}
+ function save(){if(restoring)return;try{localStorage.setItem(KEY,JSON.stringify(openIds()))}catch(e){}}
+ setInterval(save,2000);
+ document.addEventListener('click',function(e){
+   var b=e.target.closest&&e.target.closest('.bn-item');
+   if(b){document.querySelectorAll('.open[id]').forEach(function(el){if(el.id!=='bottomNav')el.classList.remove('open')});}
+   setTimeout(save,350);
+ },true);
+ function tryBox(id){
+   var base=id.replace(/(Page|Wrap)$/,'');
+   var cap=base.charAt(0).toUpperCase()+base.slice(1);
+   var cands=['more'+cap+'Box',base+'Box','more'+base+'Box','home'+cap+'Box'];
+   for(var i=0;i<cands.length;i++){var b=document.getElementById(cands[i]);if(b){b.click();return true}}
+   return false;
+ }
+ function restore(){
+   var ids=[];try{ids=JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){}
+   if(!ids.length){restoring=false;return}
+   ids.forEach(function(id){var el=document.getElementById(id);if(!el)tryBox(id)});
+   setTimeout(function(){
+     document.querySelectorAll('.open[id]').forEach(function(el){if(ids.indexOf(el.id)<0&&el.id!=='bottomNav')el.classList.remove('open')});
+     ids.forEach(function(id){var el=document.getElementById(id);if(el)el.classList.add('open')});
+   },250);
+ }
+ var tries=0;
+ var iv=setInterval(function(){tries++;restore();if(tries>=2){clearInterval(iv);setTimeout(function(){restoring=false;save()},600)}},700);
+})();
+</script>
 </body></html>
 <style>
 #soStats,#soOff{display:none!important}
@@ -14841,7 +14870,7 @@ function popup(d,title,body,say,lang,em){
  p.onclick=function(e){if(e.target===p)p.remove()};
  p.firstElementChild.onclick=function(e){if(!e.target.closest('.k2-x'))speak(say,lang)};
 }
-function cards(list,cls){return "<div class='"+(cls||'k2-grid')+"'>"+list.map(function(x,i){return "<button class='k2-card' data-i='"+i+"'>"+x+"</button>"}).join('')+"</div>"}
+function cards(list,cls,off){return "<div class='"+(cls||'k2-grid')+"'>"+list.map(function(x,i){return "<button class='k2-card' data-i='"+(i+(off||0))+"'>"+x+"</button>"}).join('')+"</div>"}
 function bindCards(root,fn){root.querySelectorAll('.k2-card').forEach(function(el){el.onclick=function(){fn(+el.dataset.i)}})}
 function build(d,root){
  if(root.dataset.k2)return;root.dataset.k2='1';
@@ -14851,11 +14880,24 @@ function build(d,root){
  +"<button class='k2-m' data-m='math'><small>🔢</small>গণিত</button>"
  +"<button class='k2-m' data-m='en'><small>🔤</small>ইংরেজি</button></div>"
  +"<div class='k2-sub' id='k2Sub'></div><div id='k2Pane'></div>"
- +"<button class='vt-btn ghost' id='k2Back' style='width:100%;margin-top:14px'>← গেম হাবে ফিরুন</button></div>";
+ +"<button class='vt-btn ghost' id='k2Back' style='display:block;width:100%;margin-top:18px;padding:16px;border:2px solid rgba(255,255,255,.6)!important;border-radius:999px;background:linear-gradient(90deg,#DB2777,#f97316)!important;color:#fff!important;font:inherit;font-size:1.15rem;font-weight:900;letter-spacing:.3px;cursor:pointer;box-shadow:0 12px 28px rgba(219,39,119,.45),inset 0 2px 0 rgba(255,255,255,.45)'>🎮 ← গেম হাবে ফিরুন</button></div>";
  var subs={bn:[['sor','স্বরবর্ণ'],['ban','ব্যঞ্জনবর্ণ'],['kar','কারচিহ্ন'],['jukto','যুক্তাক্ষর'],['din','দিন-মাস-ঋতু'],['chora','ছড়া']],
  math:[['num','সংখ্যা'],['namta','নামতা'],['jog','যোগ-বিয়োগ'],['gun','গুণ-ভাগ'],['ghori','ঘড়ি'],['taka','টাকা-পয়সা'],['shape','আকৃতি-চিহ্ন']],
  en:[['az','A-Z'],['azs','a-z'],['word','শব্দ'],['rhyme','ছড়া'],['day','দিন-মাস-রঙ']]};
  function head(t){return "<div class='k2-head'>"+t+"</div>"}
+ function calcBox(ph){return "<div style='background:linear-gradient(135deg,#DB2777,#f97316)!important;border:2px solid rgba(255,255,255,.55);border-radius:26px;padding:20px 16px;margin-bottom:14px;box-shadow:0 12px 28px rgba(219,39,119,.35);text-align:center'>"
+  +"<div style='font-size:1.25rem;font-weight:900;color:#fff!important;margin-bottom:10px'>🧮 নিজে হিসাব করুন</div>"
+  +"<input class='calcIn' inputmode='text' placeholder='"+ph+"' style='width:100%;box-sizing:border-box;border:0;border-radius:16px;padding:15px;font:inherit;font-size:1.3rem;font-weight:900;text-align:center;color:#0d4a32!important;background:#fff!important;outline:none'>"
+  +"<div class='calcOut' style='margin-top:12px'></div></div>"}
+ function calcBind(pane){var inp=pane.querySelector('.calcIn'),out=pane.querySelector('.calcOut');if(!inp)return;
+  inp.oninput=function(){var v=this.value.replace(/[০-৯]/g,function(c){return '০১২৩৪৫৬৭৮৯'.indexOf(c)}).replace(/[×xX]/g,'*').replace(/÷/g,'/').replace(/−/g,'-').replace(/=/g,'').trim();
+   if(!v||!/^[0-9+\-*/(). %^√]+$/.test(v)||/[+\-*/.(^√]$/.test(v)){out.innerHTML='';return}
+   var ex=v.replace(/(\d|\))\(/g,'$1*(').replace(/\)(\d)/g,')*$1').replace(/\^/g,'**').replace(/√\(/g,'Math.sqrt(').replace(/√(\d+(\.\d+)?)/g,'Math.sqrt($1)');
+   try{var r=Function('return ('+ex.replace(/%/g,'/100')+')')();if(typeof r!=='number'||!isFinite(r)){out.innerHTML='';return}
+    r=Math.round(r*1e10)/1e10;
+    out.innerHTML="<div style='background:#fff!important;border-radius:20px;padding:14px;color:#0d4a32!important;box-shadow:0 10px 24px rgba(0,0,0,.22)'><span style='font-size:1.2rem;font-weight:800'>"+bn(v.replace(/\*/g,' × ').replace(/\//g,' ÷ '))+" = </span><span style='display:inline-block;background:linear-gradient(90deg,#DB2777,#f97316);color:#fff!important;font-size:1.5rem;font-weight:900;padding:4px 20px;border-radius:999px'>"+bn(r)+"</span></div>";
+   }catch(e){out.innerHTML=''}}}
+
  function letterPane(list,title){
   var pane=root.querySelector('#k2Pane');
   pane.innerHTML=head(title)+cards(list.map(function(x){return "<span class='em'>"+x[3]+"</span><b>"+x[0]+"</b><small>"+x[0]+" দিয়ে "+x[1]+"</small>"}));
@@ -14864,7 +14906,7 @@ function build(d,root){
  function rhymePane(list,title,lang){
   var pane=root.querySelector('#k2Pane');
   pane.innerHTML=head(title)+list.map(function(x,i){return "<button class='k2-row' data-i='"+i+"'><span class='k2-no'>"+(lang==='bn-BD'?bn(i+1):(i+1))+"</span><span class='k2-em'>"+x[3]+"</span><b>"+esc(x[0])+"</b><small>"+esc(x[1])+"</small></button>"}).join('');
-  pane.querySelectorAll('.k2-row').forEach(function(el){el.onclick=function(){var x=list[+el.dataset.i];popup(d,x[3],"<h3>"+esc(x[0])+"</h3><div>"+esc(x[1])+"</div><pre>"+esc(x[2])+"</pre>",x[0]+". "+x[2],lang,'')}});
+  pane.querySelectorAll('.k2-row').forEach(function(el){el.onclick=function(){var x=list[+el.dataset.i];popup(d,x[3],"<h3>"+esc(x[0])+"</h3><div>"+esc(x[1])+"</div><pre>"+esc(x[2])+"</pre>",x[2],lang,'')}});
  }
  function render(){
   root.querySelectorAll('.k2-m').forEach(function(b){b.classList.toggle('on',b.dataset.m===main)});
@@ -14879,14 +14921,25 @@ function build(d,root){
   else if(main==='bn'&&sub==='chora')rhymePane(DATA.bn,'বাংলা ছড়া · '+bn(DATA.bn.length)+'টি','bn-BD');
   else if(main==='math'&&sub==='num'){var arr=[];for(i=0;i<=100;i++)arr.push(i);
     pane.innerHTML=head('সংখ্যা · ০ থেকে ১০০')+cards(arr.map(function(n){return "<b class='nb'>"+bn(n)+"</b><small>"+numWords[n]+"</small>"}),'k2-numgrid');
-    bindCards(pane,function(i){popup(d,bn(i)+" - "+i,"<h3>"+numWords[i]+" - "+enWord(i)+"</h3>",bn(i)+"। "+numWords[i],'bn-BD','🔢')});}
-  else if(main==='math'&&sub==='namta'){var h=head('নামতা · ১ থেকে ১০');for(var a=1;a<=10;a++){h+="<div class='k2-line'>"+bn(a)+" এর নামতা<br>";for(var b=1;b<=10;b++)h+=bn(a)+" × "+bn(b)+" = "+bn(a*b)+"<br>";h+="</div>"}pane.innerHTML=h;}
+    bindCards(pane,function(i){popup(d,bn(i)+" - "+i,"<h3>"+numWords[i]+" - "+enWord(i)+"</h3>",numWords[i],'bn-BD','🔢')});}
+  else if(main==='math'&&sub==='namta'){
+    var nmTable=function(a){var s='';for(var b=1;b<=10;b++)s+="<div style='display:flex!important;justify-content:space-between!important;align-items:center;padding:10px 16px;border-radius:14px;margin:6px 0;background:"+(b%2?'linear-gradient(90deg,#fdf2f8,#fce7f3)':'linear-gradient(90deg,#fff7ed,#ffedd5)')+"!important;box-shadow:0 3px 10px rgba(0,0,0,.08);font-size:1.15rem'><span>"+bn(a)+" <span style='color:#DB2777'>×</span> "+bn(b)+"</span><b style='background:linear-gradient(90deg,#DB2777,#f97316);color:#fff!important;padding:3px 14px;border-radius:999px'>"+bn(a*b)+"</b></div>";return s};
+    var nmPop=function(a){popup(d,bn(a)+' এর নামতা',"<div style='text-align:left;font-weight:800'>"+nmTable(a)+"</div>",bn(a)+' এর নামতা','bn-BD','✖️')};
+    pane.innerHTML="<div style='background:linear-gradient(135deg,#DB2777,#f97316)!important;border:2px solid rgba(255,255,255,.55);border-radius:26px;padding:20px 16px;margin-bottom:14px;box-shadow:0 12px 28px rgba(219,39,119,.35);text-align:center'>"
+    +"<div style='font-size:1.25rem;font-weight:900;color:#fff;margin-bottom:10px'>✖️ যেকোনো ঘরের নামতা</div>"
+    +"<input id='nmIn' inputmode='numeric' placeholder='সংখ্যা লিখুন · যেমন ১৮' style='width:100%;box-sizing:border-box;border:0;border-radius:16px;padding:15px;font:inherit;font-size:1.3rem;font-weight:900;text-align:center;color:#0d4a32;outline:none'>"
+    +"<div id='nmOut' style='margin-top:12px'></div></div>"
+;
+    var nmIn=pane.querySelector('#nmIn'),nmOut=pane.querySelector('#nmOut');
+    nmIn.oninput=function(){var v=this.value.replace(/[০-৯]/g,function(c){return '০১২৩৪৫৬৭৮৯'.indexOf(c)}).replace(/[^0-9]/g,'');var a=parseInt(v,10);
+      nmOut.innerHTML=a>0?"<div style='background:#fff!important;border-radius:20px;padding:14px 12px;color:#0d4a32!important;font-weight:800;box-shadow:0 10px 24px rgba(0,0,0,.22)'><div style='display:inline-block;background:linear-gradient(90deg,#0d4a32,#16a34a);color:#fff!important;font-size:1.25rem;font-weight:900;padding:6px 22px;border-radius:999px;margin-bottom:8px'>"+bn(a)+" এর নামতা</div>"+nmTable(a)+"</div>":''};
+   }
   else if(main==='math'&&sub==='jog'){var lines=[];for(i=1;i<=10;i++){lines.push(i+" + "+i+" = "+(i+i));lines.push((i+5)+" - "+i+" = 5")}
-    pane.innerHTML=head('যোগ (+) ও বিয়োগ (−)')+"<div class='k2-line'>যোগ মানে একসাথে করা<br>বিয়োগ মানে বাদ দেওয়া</div>"+cards(lines.map(function(x){return "<b style='font-size:1.5rem'>"+bn(x)+"</b>"}));
-    bindCards(pane,function(i){popup(d,bn(lines[i]),'',bn(lines[i]),'bn-BD','➕')});}
+    pane.innerHTML=calcBox('যেমন ৯*৩-৬+২/৩')+head('যোগ (+) ও বিয়োগ (−)')+"<div class='k2-line'>যোগ মানে একসাথে করা<br>বিয়োগ মানে বাদ দেওয়া</div>"+cards(lines.map(function(x){return "<b style='font-size:1.5rem'>"+bn(x)+"</b>"}));
+    bindCards(pane,function(i){popup(d,bn(lines[i]),'',bn(lines[i]),'bn-BD','➕')});calcBind(pane);}
   else if(main==='math'&&sub==='gun'){var l2=[];for(i=1;i<=10;i++){l2.push(i+" × "+i+" = "+(i*i));l2.push((i*2)+" ÷ 2 = "+i)}
-    pane.innerHTML=head('গুণ (×) ও ভাগ (÷)')+"<div class='k2-line'>গুণ মানে বারবার যোগ<br>ভাগ মানে সমান ভাগ করা</div>"+cards(l2.map(function(x){return "<b style='font-size:1.5rem'>"+bn(x)+"</b>"}));
-    bindCards(pane,function(i){popup(d,bn(l2[i]),'',bn(l2[i]),'bn-BD','✖️')});}
+    pane.innerHTML=calcBox('যেমন ৯*৩-৬+২/৩')+head('গুণ (×) ও ভাগ (÷)')+"<div class='k2-line'>গুণ মানে বারবার যোগ<br>ভাগ মানে সমান ভাগ করা</div>"+cards(l2.map(function(x){return "<b style='font-size:1.5rem'>"+bn(x)+"</b>"}));
+    bindCards(pane,function(i){popup(d,bn(l2[i]),'',bn(l2[i]),'bn-BD','✖️')});calcBind(pane);}
   else if(main==='math'&&sub==='shape'){var sh=[["⭕","বৃত্ত","Circle"],["⬛","বর্গ","Square"],["▭","আয়ত","Rectangle"],["🔺","ত্রিভুজ","Triangle"],["⭐","তারা","Star"],["❤️","হৃদয়","Heart"],["➕","যোগ","Plus"],["➖","বিয়োগ","Minus"],["✖️","গুণ","Multiply"],["➗","ভাগ","Divide"],["🟰","সমান","Equal"],["⬆️","বড়","Greater"]];
     pane.innerHTML=head('আকৃতি ও চিহ্ন')+cards(sh.map(function(x){return "<span class='em'>"+x[0]+"</span><b style='font-size:1.4rem'>"+x[1]+"</b><small>"+x[2]+"</small>"}),'k2-grid3');
     bindCards(pane,function(i){popup(d,sh[i][1],"<div>"+sh[i][2]+"</div>",sh[i][1],'bn-BD',sh[i][0])});}
@@ -14901,7 +14954,7 @@ function build(d,root){
     var groups=[["Days · দিন",["Sunday রবিবার","Monday সোমবার","Tuesday মঙ্গলবার","Wednesday বুধবার","Thursday বৃহস্পতিবার","Friday শুক্রবার","Saturday শনিবার"]],
     ["Months · মাস",["January জানুয়ারি","February ফেব্রুয়ারি","March মার্চ","April এপ্রিল","May মে","June জুন","July জুলাই","August আগস্ট","September সেপ্টেম্বর","October অক্টোবর","November নভেম্বর","December ডিসেম্বর"]],
     ["Colors · রঙ",["🔴 Red লাল","🟢 Green সবুজ","🔵 Blue নীল","🟡 Yellow হলুদ","⚫ Black কালো","⚪ White সাদা","🟠 Orange কমলা","🟣 Purple বেগুনি","🩷 Pink গোলাপি","🟤 Brown বাদামি"]]];
-    pane.innerHTML=groups.map(function(g){return head(g[0])+"<div class='k2-line'>"+g[1].join('<br>')+"</div>"}).join('');} else if(sub==='jukto'||sub==='din'||sub==='ghori'||sub==='taka'){
+    var _em=['📅','🗓️','🎨'];pane.innerHTML=cards(groups.map(function(g,i){return "<span class='em'>"+_em[i]+"</span><b>"+esc(g[0])+"</b>"}));bindCards(pane,function(i){var g=groups[i];popup(d,g[0],"<div>"+g[1].map(esc).join('<br>')+"</div>",g[1].join('. '),'en-US',_em[i])});} else if(sub==='jukto'||sub==='din'||sub==='ghori'||sub==='taka'){
     var SEC=[];
     if(sub==='jukto'){SEC=[['যুক্তাক্ষর · উদাহরণসহ',[
      ['ক্ষ','ক + ষ','ক্ষমা','🙏'],['ত্র','ত + র','ত্রিভুজ','🔺'],['জ্ঞ','জ + ঞ','জ্ঞান','📚'],['ষ্ট','ষ + ট','কষ্ট','😣'],['ষ্ঠ','ষ + ঠ','ষষ্ঠ','6️⃣'],['ন্দ','ন + দ','আনন্দ','😊'],['ন্ত','ন + ত','শান্ত','🕊️'],['ম্প','ম + প','সম্পদ','💰'],['স্ক','স + ক','স্কুল','🏫'],['স্ত','স + ত','রাস্তা','🛣️'],['স্প','স + প','স্পষ্ট','👀'],['র্ক','র + ক','তর্ক','💬'],['র্ম','র + ম','কর্ম','🛠️'],['র্থ','র + থ','অর্থ','💵'],['দ্ধ','দ + ধ','যুদ্ধ','⚔️'],['ব্ধ','ব + ধ','লব্ধ','🎁'],['ল্প','ল + প','গল্প','📖'],['শ্চ','শ + চ','পশ্চিম','🌇'],['ঞ্চ','ঞ + চ','অঞ্চল','🗺️'],['ঙ্গ','ঙ + গ','বঙ্গ','🇧🇩'],['ঙ্ক','ঙ + ক','অঙ্ক','🔢'],['ট্ট','ট + ট','চট্টগ্রাম','🏙️'],['চ্চ','চ + চ','বাচ্চা','👶'],['জ্জ','জ + জ','লজ্জা','🙈'],['ত্ত','ত + ত','উত্তর','⬆️'],['প্ত','প + ত','সপ্তাহ','📅'],['ক্ল','ক + ল','ক্লাস','🎒'],['গ্র','গ + র','গ্রাম','🏡'],['প্র','প + র','প্রথম','🥇'],['ব্র','ব + র','ব্রত','🪔'],['ক্র','ক + র','ক্রম','🔢'],['দ্র','দ + র','ভদ্র','🤵'],['শ্র','শ + র','শ্রম','💪'],['স্র','স + র','স্রোত','🌊'],['ফ্ল','ফ + ল','ফ্ল্যাগ','🚩'],['দ্ব','দ + ব','দ্বীপ','🏝️'],['শ্ব','শ + ব','বিশ্ব','🌍'],['স্ব','স + ব','স্বাধীন','🕊️'],['হ্ম','হ + ম','ব্রাহ্মণ','🧘'],['ক্ষ্ম','ক + ষ + ম','লক্ষ্মী','🪔']]]];}
@@ -14911,16 +14964,26 @@ function build(d,root){
      ['ইংরেজি ১২ মাস',[['জানুয়ারি','January','1️⃣'],['ফেব্রুয়ারি','February','2️⃣'],['মার্চ','March','3️⃣'],['এপ্রিল','April','4️⃣'],['মে','May','5️⃣'],['জুন','June','6️⃣'],['জুলাই','July','7️⃣'],['আগস্ট','August','8️⃣'],['সেপ্টেম্বর','September','9️⃣'],['অক্টোবর','October','🔟'],['নভেম্বর','November','🍂'],['ডিসেম্বর','December','🎄']]],
      ['৬ ঋতু',[['গ্রীষ্ম','বৈশাখ-জ্যৈষ্ঠ · গরম','☀️'],['বর্ষা','আষাঢ়-শ্রাবণ · বৃষ্টি','🌧️'],['শরৎ','ভাদ্র-আশ্বিন · শিউলি','🌼'],['হেমন্ত','কার্তিক-অগ্রহায়ণ · ধান','🌾'],['শীত','পৌষ-মাঘ · ঠান্ডা','❄️'],['বসন্ত','ফাল্গুন-চৈত্র · ফুল','🌸']]]];}
     else if(sub==='ghori'){
-     var H=['🕐','🕑','🕒','🕓','🕔','🕕','🕖','🕗','🕘','🕙','🕚','🕛'],hw=['একটা','দুইটা','তিনটা','চারটা','পাঁচটা','ছয়টা','সাতটা','আটটা','নয়টা','দশটা','এগারোটা','বারোটা'];
-     SEC=[['ঘড়ি দেখে সময় · কয়টা বাজে',H.map(function(e,i){return [bn(i+1)+'টা',hw[i]+' বাজে',e]})],
-          ['আধা ঘণ্টা · সাড়ে',[['সাড়ে ১টা','একটা ত্রিশ মিনিট','🕜'],['সাড়ে ২টা','দুইটা ত্রিশ মিনিট','🕝'],['সাড়ে ৩টা','তিনটা ত্রিশ মিনিট','🕞'],['সাড়ে ৪টা','চারটা ত্রিশ মিনিট','🕟'],['সাড়ে ৫টা','পাঁচটা ত্রিশ মিনিট','🕠'],['সাড়ে ৬টা','ছয়টা ত্রিশ মিনিট','🕡'],['সাড়ে ৭টা','সাতটা ত্রিশ মিনিট','🕢'],['সাড়ে ৮টা','আটটা ত্রিশ মিনিট','🕣'],['সাড়ে ৯টা','নয়টা ত্রিশ মিনিট','🕤'],['সাড়ে ১০টা','দশটা ত্রিশ মিনিট','🕥'],['সাড়ে ১১টা','এগারোটা ত্রিশ মিনিট','🕦'],['সাড়ে ১২টা','বারোটা ত্রিশ মিনিট','🕧']]]];}
+     var hw=['একটা','দুইটা','তিনটা','চারটা','পাঁচটা','ছয়টা','সাতটা','আটটা','নয়টা','দশটা','এগারোটা','বারোটা'];
+     var clock=function(h,m,sz){var nums='',ticks='',i,a,x,y;
+      for(i=1;i<=12;i++){a=(i*30-90)*Math.PI/180;x=50+38*Math.cos(a);y=50+38*Math.sin(a);
+       nums+="<text x='"+x.toFixed(1)+"' y='"+(y+4).toFixed(1)+"' text-anchor='middle' font-size='11' font-weight='900' fill='#0d4a32'>"+bn(i)+"</text>";}
+      for(i=0;i<60;i++){a=i*6*Math.PI/180;var r1=i%5?45:42;
+       ticks+="<line x1='"+(50+r1*Math.sin(a)).toFixed(1)+"' y1='"+(50-r1*Math.cos(a)).toFixed(1)+"' x2='"+(50+47*Math.sin(a)).toFixed(1)+"' y2='"+(50-47*Math.cos(a)).toFixed(1)+"' stroke='"+(i%5?'#b9d8c4':'#DB2777')+"' stroke-width='"+(i%5?1:2.4)+"' stroke-linecap='round'/>";}
+      var ha=((h%12)*30+m*.5)*Math.PI/180,ma=m*6*Math.PI/180;
+      return "<svg viewBox='0 0 100 100' style='width:"+sz+"px;height:"+sz+"px;display:block;margin:0 auto;filter:drop-shadow(0 8px 14px rgba(0,0,0,.35))'><defs><radialGradient id='cg"+h+m+sz+"' cx='35%' cy='30%'><stop offset='0%' stop-color='#ffffff'/><stop offset='70%' stop-color='#fff7e0'/><stop offset='100%' stop-color='#ffe3ef'/></radialGradient></defs><circle cx='50' cy='50' r='49' fill='url(#cg"+h+m+sz+")' stroke='#facc15' stroke-width='2.5'/>"+ticks+nums
+      +"<line x1='50' y1='50' x2='"+(50+24*Math.sin(ha)).toFixed(1)+"' y2='"+(50-24*Math.cos(ha)).toFixed(1)+"' stroke='#0d4a32' stroke-width='6' stroke-linecap='round'/>"
+      +"<line x1='50' y1='50' x2='"+(50+36*Math.sin(ma)).toFixed(1)+"' y2='"+(50-36*Math.cos(ma)).toFixed(1)+"' stroke='#DB2777' stroke-width='4' stroke-linecap='round'/>"
+      +"<circle cx='50' cy='50' r='5' fill='#f97316' stroke='#fff' stroke-width='2'/></svg>";};
+     SEC=[['ঘড়ি দেখে সময় · কয়টা বাজে',hw.map(function(w,i){return [bn(i+1)+'টা',w+' বাজে',clock(i+1,0,96),'ছোট কাঁটা '+bn(i+1)+'-এ, বড় কাঁটা ১২-তে। তাই '+w+' বাজে।',clock(i+1,0,190)]})],
+          ['আধা ঘণ্টা · সাড়ে',hw.map(function(w,i){return ['সাড়ে '+bn(i+1)+'টা','সাড়ে '+w+' বাজে',clock(i+1,30,96),'ছোট কাঁটা '+bn(i+1)+' আর '+bn(i+2>12?1:i+2)+'-এর মাঝখানে, বড় কাঁটা ৬-এ মানে ৩০ মিনিট। তাই সাড়ে '+w+' বাজে।',clock(i+1,30,190)]})]];}
     else{var notes=[2,5,10,20,50,100,200,500,1000],coins=[1,2,5];
-     SEC=[['টাকার নোট',notes.map(function(n){return ['৳'+bn(n),bn(n)+' টাকার নোট','💵']})],
-          ['পয়সা · কয়েন',coins.map(function(n){return ['৳'+bn(n),bn(n)+' টাকার কয়েন','🪙']})],
+     var noteImg={"2": "https://i.ebayimg.com/images/g/W4wAAOSw3FhljA9m/s-l1600.jpg", "5": "https://bosporshop.ru/upload/iblock/c13/da8triccg2042f11ea46n3clqm3m0g1s.jpg", "10": "https://i.etsystatic.com/15323771/r/il/2871dc/2882411160/il_680x540.2882411160_hvpm.jpg", "20": "https://www.currencybanknotes.com/images/bangladesh20takap55a-2012.jpg", "50": "https://pirkis.lt/images/prekes/36002000/36002660/2023-11-09_161401.jpg", "100": "https://thebanknotecollector.com/wp-content/uploads/2021/02/Bangladesh-100-taka-cost-3.jpg", "200": "https://banknotenews.com/wp-content/uploads/2022/11/Bangladesh_BB_200_taka_2022.00.00_B360b_PNL_%E0%A6%95%E0%A6%B2_3142310_r-1536x663.jpg", "500": "https://cdn.collectorbazar.com/products/bangladesh-500-taka-fine-banknote-585048-1.jpg", "1000": "https://probashtime.net/wp-content/uploads/2024/08/1724142612728.webp"};var coinImg={"1":"https://i.ebayimg.com/images/g/I84AAOSw~kRkRqU9/s-l1600.jpg","2":"https://i.ebayimg.com/images/g/S2kAAOSwJQZk8AVO/s-l960.jpg","5":"https://www.hobbyofkings.eu/cdn/shop/files/Bangladesh-5-Taka-Coin-Sheikh-Mujibur-Rahman-Central-Bank-Logo-KM33-2012-2013.jpg?v=1760258904"};SEC=[['টাকার নোট',notes.map(function(n){return ['৳'+bn(n),bn(n)+' টাকার নোট',noteImg[n]]})],
+          ['পয়সা · কয়েন',coins.map(function(n){return ['৳'+bn(n),bn(n)+' টাকার কয়েন',coinImg[n]]})],
           ['হিসাব শিখি',[['১০ + ১০','দশ আর দশে বিশ টাকা','➕'],['২০ + ২০','বিশ আর বিশে চল্লিশ টাকা','➕'],['৫০ + ৫০','পঞ্চাশ আর পঞ্চাশে একশ টাকা','➕'],['১০০ - ৫০','একশ থেকে পঞ্চাশ গেলে পঞ্চাশ থাকে','➖'],['৫ × ১০','পাঁচটা দশ টাকায় পঞ্চাশ টাকা','✖️'],['২ × ৫০','দুইটা পঞ্চাশ টাকায় একশ টাকা','✖️']]]];}
-    pane.innerHTML=SEC.map(function(s){return head(s[0])+cards(s[1].map(function(x){return "<span class='em'>"+x[2]+"</span><b style='font-size:1.5rem'>"+esc(x[0])+"</b><small>"+esc(x[1])+"</small>"}))}).join('');
+    if(sub==='din'){var _em2=['📅','🗓️','📆','🌸'];pane.innerHTML=cards(SEC.map(function(s,i){return "<span class='em'>"+_em2[i]+"</span><b>"+esc(s[0])+"</b>"}));bindCards(pane,function(i){var s=SEC[i];popup(d,s[0],"<div>"+s[1].map(function(x){return x[2]+' '+esc(x[0])+' · '+esc(x[1])}).join('<br>')+"</div>",s[1].map(function(x){return x[0]}).join('. '),'bn-BD',_em2[i])});}else{var _off=0;pane.innerHTML=SEC.map(function(s){var _h=head(s[0])+cards(s[1].map(function(x){return (x[2].indexOf('http')===0?"<img src='"+x[2]+"' loading='lazy' style='display:block;width:calc(100% + 14px);margin:-16px -7px 10px;aspect-ratio:"+(x[1].indexOf('কয়েন')>=0?'1/0.9':'2/1.05')+";object-fit:"+(x[1].indexOf('কয়েন')>=0?'contain;background:#fff':'cover')+";object-position:"+(x[0]==='৳২০'||x[0]==='৳৫০০'||x[0]==='৳১০০০'?'top':'center')+";border-radius:16px 16px 0 0'>":x[2].indexOf('<svg')===0?x[2]:"<span class='em'>"+x[2]+"</span>")+"<b style='font-size:1.5rem'>"+esc(x[0])+"</b>"+(x[2].indexOf('http')===0?'':"<small>"+esc(x[1])+"</small>")}),null,_off);_off+=s[1].length;return _h}).join('');
     var flat=[];SEC.forEach(function(s){s[1].forEach(function(x){flat.push(x)})});
-    bindCards(pane,function(i){var x=flat[i];popup(d,x[0],"<h3>"+esc(x[1])+"</h3>",x[0]+"। "+x[1],'bn-BD',x[2])});
+    bindCards(pane,function(i){var x=flat[i],isImg=x[2].indexOf('http')===0,isClock=x[2].indexOf('<svg')===0;popup(d,x[0],(isImg?"<img src='"+x[2]+"' style='display:block;width:100%;aspect-ratio:"+(x[1].indexOf('কয়েন')>=0?'1/0.9':'2/1.05')+";object-fit:"+(x[1].indexOf('কয়েন')>=0?'contain;background:#fff':'cover')+";object-position:"+(x[0]==='৳২০'||x[0]==='৳৫০০'||x[0]==='৳১০০০'?'top':'center')+";border-radius:16px;box-shadow:0 10px 24px rgba(0,0,0,.3)'>":"")+"<h3>"+esc(x[1])+"</h3>"+(x[3]?"<div>"+esc(x[3])+"</div>":""),x[1],'bn-BD',isImg?(x[1].indexOf('কয়েন')>=0?'🪙':'💵'):(isClock?x[4]:x[2]))});}
   }
   try{root.scrollIntoView()}catch(e){}
  }
@@ -15067,10 +15130,7 @@ setInterval(function(){
  var b1=document.createElement('button');b1.className='more-box';b1.id='moreFarmerBox';
  b1.innerHTML="<span class='ic'>🌾</span><b>কৃষকের জন্য</b><small>জমির মাপ · সার হিসাব · ফসল ক্যালেন্ডার</small>";
  b1.onclick=function(){if(!farmer)farmer=buildFarmer();farmer.classList.add('open');farmer.scrollTop=0};
- var b2=document.createElement('button');b2.className='more-box';b2.id='moreKitchenBox';
- b2.innerHTML="<span class='ic'>🍳</span><b>গৃহিণীর জন্য</b><small>রেসিপি · মাপ · বাজারের হিসাব</small>";
- b2.onclick=function(){if(!kitchen)kitchen=buildKitchen();kitchen.classList.add('open');kitchen.scrollTop=0};
- grid.appendChild(b1);grid.appendChild(b2);
+ grid.appendChild(b1);
 },400);
 })();
 </script>
