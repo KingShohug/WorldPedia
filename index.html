@@ -10327,18 +10327,17 @@ window.__seatBox=function(pick,openPop){
  function mpPut(no,val){return mpOpenDB().then(function(db){return new Promise(function(res){var q=db.transaction('p','readwrite').objectStore('p').put(val,no);q.onsuccess=function(){res(1)};q.onerror=function(){res(0)};});}).catch(function(){return 0});}
  function mpKeys(){return mpOpenDB().then(function(db){return new Promise(function(res){var q=db.transaction('p').objectStore('p').getAllKeys();q.onsuccess=function(){res(q.result||[])};q.onerror=function(){res([])};});}).catch(function(){return []});}
  function mpDel(no){return mpOpenDB().then(function(db){return new Promise(function(res){var q=db.transaction('p','readwrite').objectStore('p').delete(no);q.onsuccess=function(){res(1)};q.onerror=function(){res(0)};});}).catch(function(){return 0});}
- function mpListProxy(u){return ['https://api.allorigins.win/get?url='+encodeURIComponent(u),'https://api.allorigins.win/raw?url='+encodeURIComponent(u),'https://test.cors.workers.dev/?'+encodeURIComponent(u),'https://corsproxy.org/?'+encodeURIComponent(u),'https://api.cors.lol/?url='+encodeURIComponent(u),'https://api.codetabs.com/v1/proxy?quest='+encodeURIComponent(u),'https://corsproxy.io/?url='+encodeURIComponent(u),'https://api.cors.lol/?url='+encodeURIComponent(u),'https://proxy.corsfix.com/?'+u,'https://cors.eu.org/'+u,'https://r.jina.ai/'+u,u];}
+ function mpListProxy(u){return [u,'https://api.allorigins.win/raw?url='+encodeURIComponent(u),'https://api.codetabs.com/v1/proxy?quest='+encodeURIComponent(u),'https://corsproxy.io/?url='+encodeURIComponent(u),'https://api.cors.lol/?url='+encodeURIComponent(u),'https://proxy.corsfix.com/?'+u,'https://api.allorigins.win/get?url='+encodeURIComponent(u)];}
  function mpImgProxy(u){var bare=u.replace(/^https?:\/\//,'');return ['https://wsrv.nl/?url='+encodeURIComponent(bare)+'&w=300&h=360&fit=cover&a=top&output=jpg&q=82','https://images.weserv.nl/?url='+encodeURIComponent(bare)+'&w=300&h=360&fit=cover&a=top&output=jpg&q=82',u,'https://api.allorigins.win/raw?url='+encodeURIComponent(u),'https://api.codetabs.com/v1/proxy?quest='+encodeURIComponent(u),'https://corsproxy.io/?url='+encodeURIComponent(u)];}
  function mpFetch(u,asBlob){
    var list=asBlob?mpImgProxy(u):mpListProxy(u);
    function one(url){var ctl=('AbortController' in window)?new AbortController():null;
-     var tm=ctl?setTimeout(function(){ctl.abort()},9000):0;
+     var tm=ctl?setTimeout(function(){ctl.abort()},25000):0;
      return fetch(url,ctl?{signal:ctl.signal}:undefined).then(function(r){clearTimeout(tm);if(!r.ok)throw 0;return asBlob?r.blob():r.text();}).then(function(v){if(!asBlob&&v&&v.charAt(0)==='{'){try{var jj=JSON.parse(v);if(jj.contents)v=jj.contents;}catch(e){}}
        if(asBlob){if(!v||v.size<1000||(v.type&&v.type.indexOf('image')!==0))throw 0;}
        else if(!v||v.length<500||(v.indexOf('Panchagarh')<0&&v.indexOf('Women Seat')<0&&v.indexOf('/api/upload/')<0))throw 0;
        return v;}).catch(function(e){clearTimeout(tm);throw e;});}
-   return new Promise(function(res,rej){var left=list.length;
-     list.forEach(function(url){one(url).then(res,function(){if(--left<=0)rej(0);});});});
+   var i=0;function next(){if(i>=list.length)return Promise.reject(0);return one(list[i++]).catch(next);}return next();
  }
  function mpParseList(h){
    var map={};
@@ -10441,10 +10440,13 @@ window.__seatBox=function(pick,openPop){
  function mpMap(){
    if(mpListP)return mpListP;
    try{var c=localStorage.getItem('mpmap8');if(c){var cm=JSON.parse(c);if(Object.keys(cm).length>=50){mpListP=Promise.resolve(cm);return mpListP;}}}catch(e){}
-   var urls=[1,2,3,4,5,6,7].map(function(pg){return 'https://www.parliament.gov.bd/members/list-of-members?limit=50&page='+pg;});
-   urls.unshift('https://www.parliament.gov.bd/members/list-of-members?limit=350&page=1');
-   var direct=Promise.all(urls.map(function(u){return mpFetch(u,false).then(function(h){return mpParseList(h);}).catch(function(){return {};});}))
-     .then(function(ms){var m={};ms.forEach(function(x){Object.keys(x).forEach(function(k){if(!m[k])m[k]=x[k];});});return m;});
+   var direct=mpFetch('https://www.parliament.gov.bd/members/list-of-members?limit=350&page=1',false).then(function(h){return mpParseList(h);}).catch(function(){return {};})
+     .then(function(m){if(Object.keys(m).length>=200)return m;
+       var pg=1;function step(){if(pg>7)return Promise.resolve(m);
+         return mpFetch('https://www.parliament.gov.bd/members/list-of-members?limit=50&page='+(pg++),false).then(function(h){var x=mpParseList(h);Object.keys(x).forEach(function(k){if(!m[k])m[k]=x[k];});}).catch(function(){}).then(step);}
+       return step();})
+     .then(function(m){if(Object.keys(m).length>=20)return m;
+       return mpWiki().then(function(w){Object.keys(w).forEach(function(k){if(!m[k])m[k]=w[k];});return m;}).catch(function(){return m;});});
    mpListP=direct.then(function(rs){
      var map=rs;
      if(Object.keys(map).length<20)throw 0;
@@ -10460,9 +10462,10 @@ window.__seatBox=function(pick,openPop){
        fr.onerror=function(){rej(0)};fr.readAsDataURL(b);});
    });
  }
+ function mpImgTag(src,style){var list=mpImgProxy(src);return '<img alt="" loading="lazy" style="'+style+'" src="'+list[0]+'" data-alt="'+list.slice(1).join('|')+'" onerror="var a=this.dataset.alt.split(\'|\');if(a[0]){this.src=a[0];this.dataset.alt=a.slice(1).join(\'|\')}else this.remove()">';}
  function mpPhoto(no){
    var box=document.getElementById('mpPhoto');if(!box)return;
-   function show(src){box.innerHTML='<img alt="" style="width:150px;height:180px;object-fit:cover;object-position:top;border-radius:16px;border:2px solid rgba(255,210,63,.7);display:block;margin:0 auto" src="'+src+'">';}
+   function show(src){box.innerHTML=src.indexOf('data:')===0?'<img alt="" style="width:150px;height:180px;object-fit:cover;object-position:top;border-radius:16px;border:2px solid rgba(255,210,63,.7);display:block;margin:0 auto" src="'+src+'">':mpImgTag(src,'width:150px;height:180px;object-fit:cover;object-position:top;border-radius:16px;border:2px solid rgba(255,210,63,.7);display:block;margin:0 auto');}
    mpGet(no).then(function(c){
      if(c){show(c);return;}
      return mpMap().then(function(map){
@@ -10536,7 +10539,7 @@ window.__seatBox=function(pick,openPop){
      mpGet(no).then(function(c){
        if(c){el.innerHTML='<img alt="" style="width:100%;height:100%;object-fit:cover;object-position:top" src="'+c+'">';return;}
        return mpMap().then(function(map){var src=map[no];if(!src)return;
-         el.innerHTML='<img alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:top" src="'+src+'">';
+         el.innerHTML=mpImgTag(src,'width:100%;height:100%;object-fit:cover;object-position:top');
          mpSave(no,src).catch(function(){});});
      }).catch(function(){});
    });};
